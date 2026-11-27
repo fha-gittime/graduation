@@ -10,3 +10,18 @@ Sebuah situs web yang Anda bisa menaruh sebuah file audio berisi seseorang berbi
 So users can try to understand what they're saying without trying to follow their voices.
 
 Jadi pengguna bisa mencoba untuk memahami apa yang mereka bicarakan tanpa mencoba untuk mengikuti suara mereka.
+
+
+
+
+
+# Things I can do right now:
+- Making discord bots
+- Making websites with Jinja and Flask
+- Designing UI and UX
+- Databases
+- Chatbots
+- Word Cloud
+- Trained AI Model for recognizing images and texts
+- Translation features
+
